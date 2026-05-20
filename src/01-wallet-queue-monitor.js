@@ -1,0 +1,1 @@
+console.log("Monitors wallet queue events.")

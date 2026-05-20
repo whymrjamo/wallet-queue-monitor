@@ -1,0 +1,10 @@
+{
+  "name": "01-wallet-queue-monitor",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node src/01-wallet-queue-monitor.js",
+    "tracker": "node src/achievement-tracker.js",
+    "roadmap": "node src/achievement-tracker.js --roadmap",
+    "test": "echo ok"
+  }
+}
